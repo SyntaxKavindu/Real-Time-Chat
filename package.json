@@ -2,6 +2,9 @@
   "name": "real-time-chat",
   "version": "1.0.0",
   "main": "server/index.js",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
   "scripts": {
     "dev": "nodemon server/index.js",
     "start": "node server/index.js",
@@ -14,7 +17,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "body-parser": "^1.20.2",
     "cookie": "^1.0.2",
     "cookie-parser": "^1.4.7",
@@ -23,7 +26,7 @@
     "express": "^4.21.2",
     "jsonwebtoken": "^9.0.2",
     "mailtrap": "^3.4.0",
-    "mongoose": "^8.9.5",
+    "mongoose": "^9.13.6",
     "socket.io": "^4.8.1"
   }
 }
